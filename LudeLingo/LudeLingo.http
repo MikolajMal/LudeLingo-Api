@@ -1,0 +1,6 @@
+@LudeLingo_HostAddress = http://localhost:5175
+
+GET {{LudeLingo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
