@@ -34,6 +34,8 @@ The whole backend (API + database) starts with a single command thanks to Docker
 
 ## 🚀 Getting Started
 
+> To run the whole application (frontend, API and database) with one command, use the [LudeLingo](https://github.com/MikolajMal/LudeLingo) repository. The instructions below start only the API and the database.
+
 ### Prerequisites
 
 - [Git](https://git-scm.com/)
@@ -44,8 +46,8 @@ The whole backend (API + database) starts with a single command thanks to Docker
 1. **Clone the repository**
 
    ```bash
-   git clone <repository-url>
-   cd <repository-folder>
+   git clone https://github.com/MikolajMal/LudeLingo-Api.git
+   cd LudeLingo-Api
    ```
 
 2. **Create your `.env` file**
@@ -152,4 +154,5 @@ curl "http://localhost:5175/api/quiz?amountOfQuestions=2&amountOfAnswersPerQuest
 
 ## 🔗 Related Repositories
 
-- **Frontend (Angular):** [LudeLingo-Frontend](<frontend-repository-url>)
+- **Run everything with Docker Compose:** [MikolajMal/LudeLingo](https://github.com/MikolajMal/LudeLingo)
+- **Frontend (Angular):** [MikolajMal/LudeLingo-Frontend](https://github.com/MikolajMal/LudeLingo-Frontend)
