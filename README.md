@@ -8,6 +8,9 @@
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger" />
 </p>
+<p>
+  <a href="https://github.com/MikolajMal/LudeLingo-Api/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/MikolajMal/LudeLingo-Api/ci.yml?branch=main&label=build" alt="CI status" /></a>
+</p>
 
 ## 📖 About
 
